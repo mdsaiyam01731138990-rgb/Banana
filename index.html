@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Banana World</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka+One&family=Nunito:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div id="banana-container"></div>
+
+    <nav class="navbar">
+        <div class="logo">BananaHub</div>
+        <ul class="nav-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#facts">Facts</a></li>
+            <li><a href="#gallery">Gallery</a></li>
+            <li><a href="#game">Mini Game</a></li>
+        </ul>
+        <div class="hamburger">☰</div>
+    </nav>
+
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h1 class="bounce-text">Welcome to <span class="highlight">Banana World</span></h1>
+            <p class="subtitle">The most a-peeling website on the internet!</p>
+            <div class="banana-counter">
+                <span id="banana-count">0</span> bananas collected
+            </div>
+            <button class="cta-btn" onclick="collectBanana()">Collect Banana</button>
+        </div>
+        <div class="hero-banana">🍌</div>
+    </section>
+
+    <section id="facts" class="facts-section">
+        <h2>Banana Facts</h2>
+        <div class="facts-grid">
+            <div class="fact-card" onclick="flipCard(this)">
+                <div class="fact-front">
+                    <span class="fact-icon">🧬</span>
+                    <h3>DNA Match</h3>
+                </div>
+                <div class="fact-back">
+                    <p>Humans share about 50% of their DNA with bananas!</p>
+                </div>
+            </div>
+            <div class="fact-card" onclick="flipCard(this)">
+                <div class="fact-front">
+                    <span class="fact-icon">⚡</span>
+                    <h3>Energy Boost</h3>
+                </div>
+                <div class="fact-back">
+                    <p>Bananas are a great pre-workout snack with natural sugars and fiber.</p>
+                </div>
+            </div>
+            <div class="fact-card" onclick="flipCard(this)">
+                <div class="fact-front">
+                    <span class="fact-icon">🌍</span>
+                    <h3>Popular Fruit</h3>
+                </div>
+                <div class="fact-back">
+                    <p>Bananas are the most popular fruit in the world!</p>
+                </div>
+            </div>
+            <div class="fact-card" onclick="flipCard(this)">
+                <div class="fact-front">
+                    <span class="fact-icon">🎭</span>
+                    <h3>Mood Booster</h3>
+                </div>
+                <div class="fact-back">
+                    <p>They contain tryptophan which helps improve your mood.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="gallery" class="gallery-section">
+        <h2>Banana Gallery</h2>
+        <div class="gallery-grid">
+            <div class="gallery-item">
+                <div class="banana-art">🍌</div>
+                <p>Classic Yellow</p>
+            </div>
+            <div class="gallery-item">
+                <div class="banana-art">🍌✨</div>
+                <p>Sparkle Banana</p>
+            </div>
+            <div class="gallery-item">
+                <div class="banana-art">🐵🍌</div>
+                <p>Monkey Favorite</p>
+            </div>
+            <div class="gallery-item">
+                <div class="banana-art">🍌🥤</div>
+                <p>Banana Smoothie</p>
+            </div>
+            <div class="gallery-item">
+                <div class="banana-art">🍌🍞</div>
+                <p>Banana Bread</p>
+            </div>
+            <div class="gallery-item">
+                <div class="banana-art">🍌🎪</div>
+                <p>Circus Banana</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="game" class="game-section">
+        <h2>Catch the Banana!</h2>
+        <div class="game-container">
+            <div id="game-area">
+                <div id="player">🧺</div>
+                <div id="falling-banana">🍌</div>
+                <div id="score">Score: 0</div>
+            </div>
+            <p class="game-instructions">Use arrow keys or tap sides to move the basket!</p>
+            <button class="game-btn" onclick="startGame()">Start Game</button>
+        </div>
+    </section>
+
+    <footer>
+        <p>Made with 🍌 by Banana Enthusiasts | <span id="year"></span></p>
+        <div class="social-links">
+            <a href="#">🐦</a>
+            <a href="#">📸</a>
+            <a href="#">🐙</a>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
